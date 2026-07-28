@@ -1,0 +1,19 @@
+# macOS Finder metadata
+.DS_Store
+._*
+
+# LaTeX build artifacts -- the compiled PDFs are tracked, the intermediates are not
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb

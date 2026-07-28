@@ -1,0 +1,10 @@
+# This directory holds the LaTeX sources, figures, tools and build artifacts for
+# the lecture notes. Only the compiled PDF is published to the public repo;
+# everything else stays local.
+#
+# Ignore everything...
+*
+
+# ...except this file and the compiled notes.
+!.gitignore
+!lecture_notes_m371.pdf
